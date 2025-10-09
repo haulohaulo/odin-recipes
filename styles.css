@@ -1,0 +1,46 @@
+
+
+* {
+    text-align: center;
+   
+}
+
+
+body {
+    background-color: #eee;
+    
+    
+}
+
+.card {
+    width: 500px;
+    margin: auto;
+}
+
+.menu {
+    display: inline-block;
+    background: #f58027;
+    padding: 15px 50px;
+    margin: 32px;
+}
+
+
+.menu img {
+    display: block;
+    margin: auto;
+}
+
+
+.menu a {
+    background-color: aqua;
+    margin: 20px;
+}
+
+
+
+
+
+li {
+    text-align: left;
+}
+
